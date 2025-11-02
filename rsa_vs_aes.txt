@@ -1,0 +1,3 @@
+RSA operates with asymmetrical public/private key pairs and is thus cryptographically intensive and slow, which means it is only good for small data pieces like keys or digital signatures.
+
+AES, meanwhile, is a symmetric algorithm and it employs a single key, which is shared, for both encryption and decryption. It is very fast and is used for the encryption of large files or communication lines.
